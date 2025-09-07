@@ -40,7 +40,7 @@ But so it's really cool that there's this gap between pencils down - you're done
 
 **Adam:** Yeah that's great. Thanks for that introduction. So we have before we get into the team itself we have four great members of team Atlanta here. So why don't we go around. Taesoo, why don't you introduce yourself first to the good people.
 
-## Team Introductions [3:43]*https://youtu.be/w-HZtwUXByg?t=223)
+## Team Introductions [3:43](https://youtu.be/w-HZtwUXByg?t=223)
 
 **Taesoo:** Okay. First of all, thank you for your dedication. That's your amazing efforts. Okay. I really appreciate what you're doing. I always admire what you're doing for community particular AIxCC. That's great. I'm Taesoo Kim. I'm currently professor at Georgia Tech as well as VP at Samsung Research. Samsung research always want me to say those when I be present in public space.
 
